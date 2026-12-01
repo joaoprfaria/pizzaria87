@@ -1,0 +1,84 @@
+/* Estilos do painel Kanban da cozinha (KDS). Complementa pizzaria87.css sem alterá-lo. */
+
+.p87-kds-coluna {
+    background-color: rgba(30, 24, 32, 0.85);
+    border: 2px solid #4a3d4f;
+    border-radius: 14px;
+    padding: 0.75rem;
+    min-height: 60vh;
+}
+
+.p87-kds-coluna > h2 {
+    font-size: 1.1rem;
+    font-weight: 800;
+    margin-bottom: 0.75rem;
+}
+
+.p87-kds-pendentes { border-color: var(--p87-gold); }
+.p87-kds-pendentes > h2 { color: var(--p87-gold); }
+.p87-kds-preparo { border-color: #4da3ff; }
+.p87-kds-preparo > h2 { color: #4da3ff; }
+.p87-kds-prontos { border-color: #2ea66a; }
+.p87-kds-prontos > h2 { color: #3ddc84; }
+
+.p87-kds-card {
+    background-color: #271f2a;
+    color: var(--p87-cream);
+    border: 1px solid #4a3d4f;
+    border-radius: 10px;
+    padding: 0.75rem;
+    margin-bottom: 0.75rem;
+}
+
+.p87-kds-card .p87-kds-titulo {
+    font-weight: 800;
+}
+
+.p87-kds-card .p87-kds-itens {
+    list-style: none;
+    padding: 0;
+    margin: 0.5rem 0;
+}
+
+.p87-kds-card .p87-kds-obs {
+    display: block;
+    font-size: 0.85rem;
+    color: var(--p87-gold);
+}
+
+.p87-kds-espera-atrasado {
+    color: #ff7b72;
+    font-weight: 700;
+}
+
+.p87-kds-vazio {
+    text-align: center;
+    opacity: 0.5;
+    padding: 1.5rem 0;
+}
+
+/* Botões grandes o bastante para toque em tablet com as mãos ocupadas */
+.p87-kds-card .btn {
+    min-height: 44px;
+}
+
+.p87-theme .modal-content {
+    background-color: var(--p87-card-bg);
+    color: var(--p87-cream);
+    border: 2px solid var(--p87-gold);
+    border-radius: 14px;
+}
+
+.p87-theme .modal-header,
+.p87-theme .modal-footer {
+    border-color: rgba(244, 180, 26, 0.35);
+}
+
+.p87-theme .modal-content .form-control {
+    background-color: #2a222d;
+    color: var(--p87-cream);
+    border-color: #4a3d4f;
+}
+
+.p87-modal-sucesso .modal-content { border-color: #2ea66a; }
+.p87-modal-falta .modal-content { border-color: #fd7e14; }
